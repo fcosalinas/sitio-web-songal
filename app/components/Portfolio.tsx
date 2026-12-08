@@ -3,7 +3,7 @@
 import Image from "next/image";
 import { useEffect, useState } from "react";
 
-type Project = {
+export type Project = {
   title: string;
   tag: string;
   desc: string;
@@ -12,7 +12,7 @@ type Project = {
   note?: { text: string; href: string; label: string };
 };
 
-const PROJECTS: Project[] = [
+export const PROJECTS: Project[] = [
   {
     title: "Surdat",
     tag: "BI ejecutivo",
