@@ -17,7 +17,7 @@ export default function Contact() {
         <div className="grid lg:grid-cols-12 gap-12 lg:gap-16">
           {/* Columna izquierda: copy + datos de contacto */}
           <div className="lg:col-span-5">
-            <p className="marker-num text-brand-teal uppercase">
+            <p className="marker-num text-brand-teal-dark uppercase">
               Conversemos
             </p>
             <h2 className="mt-4 font-display text-4xl lg:text-5xl xl:text-6xl tracking-tight text-brand-dark leading-[1.05]">

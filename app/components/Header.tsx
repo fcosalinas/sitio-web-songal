@@ -58,7 +58,7 @@ export default function Header() {
           <div className="hidden lg:block">
             <Link
               href="/#contacto"
-              className="inline-flex items-center gap-2 px-5 py-2.5 bg-brand-dark text-white text-sm font-medium rounded-full hover:bg-brand-teal transition-all duration-300 hover:gap-3"
+              className="inline-flex items-center gap-2 px-5 py-2.5 bg-brand-dark text-white text-sm font-medium rounded-full hover:bg-brand-teal-dark transition-all duration-300 hover:gap-3"
             >
               Conversemos
               <span aria-hidden>→</span>

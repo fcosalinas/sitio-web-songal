@@ -78,7 +78,7 @@ export default function Services() {
     <section id="servicios" className="relative py-24 lg:py-32">
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
         <div className="max-w-3xl">
-          <p className="marker-num text-brand-teal uppercase">
+          <p className="marker-num text-brand-teal-dark uppercase">
             En qué te ayudamos
           </p>
           <h2 className="mt-4 font-display text-4xl lg:text-5xl xl:text-6xl tracking-tight text-brand-dark leading-[1.05]">
@@ -107,7 +107,7 @@ export default function Services() {
 
               <div className="md:col-span-6">
                 {s.eyebrow && (
-                  <p className="marker-num text-brand-teal uppercase mb-3">
+                  <p className="marker-num text-brand-teal-dark uppercase mb-3">
                     {s.eyebrow}
                   </p>
                 )}
@@ -121,7 +121,7 @@ export default function Services() {
                   <Link
                     href={s.href}
                     aria-label={`Ver en detalle: ${s.title}`}
-                    className="mt-6 inline-flex items-center gap-2 px-5 py-2.5 bg-brand-dark text-white text-sm font-medium rounded-full hover:bg-brand-teal transition-all duration-300 hover:gap-3"
+                    className="mt-6 inline-flex items-center gap-2 px-5 py-2.5 bg-brand-dark text-white text-sm font-medium rounded-full hover:bg-brand-teal-dark transition-all duration-300 hover:gap-3"
                   >
                     Ver en detalle
                     <span aria-hidden>→</span>

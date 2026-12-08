@@ -51,7 +51,7 @@ export default function ValueProps() {
     >
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
         <div className="max-w-2xl">
-          <p className="marker-num text-brand-teal uppercase">
+          <p className="marker-num text-brand-teal-dark uppercase">
             Nuestra propuesta
           </p>
           <h2 className="mt-4 font-display text-4xl lg:text-5xl tracking-tight text-brand-dark leading-[1.1]">
