@@ -263,7 +263,7 @@ export default function PrototipoV2() {
       {/* ---------- Contacto ---------- */}
       <section id="contacto" className="px-6 pb-24 pt-24 text-center lg:px-14 lg:pt-30">
         <h2
-          className={`${styles.display} ${styles.shine} font-black text-[clamp(52px,11vw,168px)] leading-[0.95] tracking-[-0.05em]`}
+          className={`${styles.display} ${styles.shine} font-black text-[clamp(36px,12vw,168px)] leading-[0.95] tracking-[-0.05em]`}
         >
           Conversemos.
         </h2>
@@ -275,7 +275,7 @@ export default function PrototipoV2() {
             href={waLink}
             target="_blank"
             rel="noopener noreferrer"
-            className="rounded-full bg-brand-teal px-[30px] py-[18px] font-semibold text-brand-dark transition-colors hover:bg-white"
+            className="whitespace-nowrap rounded-full bg-brand-teal px-6 py-[18px] font-semibold sm:px-[30px] text-brand-dark transition-colors hover:bg-white"
           >
             Escribir por WhatsApp →
           </a>
