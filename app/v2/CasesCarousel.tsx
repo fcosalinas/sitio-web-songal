@@ -2,49 +2,11 @@
 
 import Image from "next/image";
 import { useEffect, useState, type CSSProperties } from "react";
+import { PROJECTS } from "../components/Portfolio";
 import styles from "./v2.module.css";
 
-type Case = { title: string; tag: string; desc: string; src: string };
-
-// Mismo contenido que app/components/Portfolio.tsx.
-const CASES: Case[] = [
-  {
-    title: "Surdat",
-    tag: "BI ejecutivo",
-    desc: "Indicadores y dashboards modulares para la gerencia.",
-    src: "/portfolio/surdat.png",
-  },
-  {
-    title: "ProjectHub",
-    tag: "Marketplace B2B",
-    desc: "Plataforma multi-rol para conectar proveedores y clientes.",
-    src: "/portfolio/projecthub.png",
-  },
-  {
-    title: "Akili",
-    tag: "Geointeligencia satelital",
-    desc: "Identificación satelital de árboles con riesgo eléctrico para distribuidoras.",
-    src: "/portfolio/akili.png",
-  },
-  {
-    title: "YoLoTengo",
-    tag: "Producto propio · Marketplace con IA",
-    desc: "Servicio de Surmetric que conecta a emprendedores con proveedores de su región, solos o en paquetes.",
-    src: "/portfolio/yolotengo.png",
-  },
-  {
-    title: "Plataforma Ganadera",
-    tag: "Producción lechera",
-    desc: "Métricas de producción y costos del plantel lechero en tiempo real.",
-    src: "/portfolio/plataforma-ganadera.png",
-  },
-  {
-    title: "Monitoreo Climático",
-    tag: "Alertas agrícolas",
-    desc: "Alertas y recomendaciones para la ventana óptima de operación.",
-    src: "/portfolio/monitoreo-climatico.png",
-  },
-];
+// Misma fuente que el portafolio del home, para que /v2 no quede desfasada.
+const CASES = PROJECTS;
 
 const N = CASES.length;
 const STEP = 360 / N;
@@ -72,17 +34,17 @@ export default function CasesCarousel() {
   };
 
   const ctl =
-    "w-14 h-14 rounded-full border border-[#5D6978] text-white transition-colors hover:bg-[#00B2AC] hover:border-[#00B2AC] hover:text-brand-dark";
+    "w-14 h-14 rounded-full border border-brand-gray-500 text-white transition-colors hover:bg-brand-teal hover:border-brand-teal hover:text-brand-dark";
 
   return (
     <div>
       <div className="px-6 lg:px-14 flex flex-wrap items-end justify-between gap-x-12 gap-y-6">
         <div>
-          <p className="text-sm font-semibold uppercase tracking-[0.1em] text-[#00B2AC]">
+          <p className="font-mono text-[13px] font-medium uppercase tracking-[0.1em] text-brand-teal">
             Casos reales
           </p>
           <h2
-            className={`${styles.display} mt-4 max-w-[820px] font-extrabold text-[clamp(34px,4.4vw,64px)] leading-[1.02] tracking-[-0.03em]`}
+            className={`${styles.display} mt-4 max-w-[820px] font-black text-[clamp(34px,4.4vw,64px)] leading-[1.02] tracking-[-0.03em]`}
           >
             Esto es lo que pasa cuando la tecnología trabaja para ti.
           </h2>
@@ -147,15 +109,30 @@ export default function CasesCarousel() {
             <span key={c.title} className={`${styles.dot} ${i === cur ? styles.dotOn : ""}`} />
           ))}
         </div>
-        <p className="mt-7 text-sm font-semibold uppercase tracking-[0.1em] text-[#00B2AC]">
-          0{cur + 1} / 0{N} · {active.tag}
+        <p className="mt-7 font-mono text-[13px] font-medium uppercase tracking-[0.1em] text-brand-teal">
+          {String(cur + 1).padStart(2, "0")} / {String(N).padStart(2, "0")} · {active.tag}
         </p>
         <h3
           className={`${styles.display} mt-2.5 font-extrabold text-[clamp(36px,4.4vw,64px)] leading-none tracking-[-0.03em]`}
         >
           {active.title}
         </h3>
-        <p className="mt-4 max-w-[620px] min-h-[58px] text-brand-gray-300">{active.desc}</p>
+        <p className="mt-4 max-w-[620px] text-brand-gray-300">{active.desc}</p>
+        <div className="mt-3 min-h-[29px] text-brand-gray-300">
+          {active.note && (
+            <p>
+              {active.note.text}{" "}
+              <a
+                href={active.note.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-semibold text-brand-teal underline-offset-4 hover:underline"
+              >
+                {active.note.label} ↗
+              </a>
+            </p>
+          )}
+        </div>
       </div>
     </div>
   );

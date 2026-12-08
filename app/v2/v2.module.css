@@ -3,11 +3,12 @@
 
 .root {
   --ease: cubic-bezier(0.16, 1, 0.3, 1);
-  font-family: var(--font-v2-body), system-ui, sans-serif;
+  --teal: #00968e;
+  --teal-rgb: 0, 150, 142;
 }
 
 .display {
-  font-family: var(--font-v2-display), system-ui, sans-serif;
+  font-family: var(--font-display);
 }
 
 @keyframes drift1 {
@@ -84,8 +85,8 @@
   transform: rotateX(68deg);
   transform-origin: 50% 0;
   background-image:
-    linear-gradient(rgba(0, 178, 172, 0.45) 1.5px, transparent 1.5px),
-    linear-gradient(90deg, rgba(0, 178, 172, 0.45) 1.5px, transparent 1.5px);
+    linear-gradient(rgba(var(--teal-rgb), 0.35) 1.5px, transparent 1.5px),
+    linear-gradient(90deg, rgba(var(--teal-rgb), 0.35) 1.5px, transparent 1.5px);
   background-size: 64px 64px;
   animation: floor 1.6s linear infinite;
 }
@@ -110,9 +111,9 @@
   overflow: hidden;
   background: #2d3140;
   box-shadow:
-    0 0 0 1px rgba(0, 178, 172, 0.6),
+    0 0 0 1px rgba(var(--teal-rgb), 0.6),
     0 60px 140px rgba(0, 0, 0, 0.6),
-    0 0 120px rgba(0, 178, 172, 0.35);
+    0 0 120px rgba(var(--teal-rgb), 0.3);
   animation: hover3d 7s ease-in-out infinite alternate;
 }
 .frame {
@@ -173,8 +174,8 @@
   filter: none;
   cursor: default;
   box-shadow:
-    0 0 0 2px #00b2ac,
-    0 40px 120px rgba(0, 178, 172, 0.35);
+    0 0 0 2px var(--teal),
+    0 40px 120px rgba(var(--teal-rgb), 0.3);
 }
 .cardOn img { animation: kb 9s ease-in-out infinite alternate; }
 
@@ -182,12 +183,12 @@
   width: 10px;
   height: 10px;
   border-radius: 9999px;
-  background: #5d6978;
+  background: #8e9aa8;
   transition: width 0.5s var(--ease), background 0.5s;
 }
 .dotOn {
   width: 44px;
-  background: #00b2ac;
+  background: var(--teal);
 }
 
 /* ---------- Tarjetas giratorias ---------- */
@@ -218,15 +219,10 @@
 }
 .back {
   transform: rotateY(180deg);
-  background: #00766f;
-}
-.outline {
-  color: transparent;
-  -webkit-text-stroke: 1.5px #00b2ac;
 }
 
 .shine {
-  background: linear-gradient(90deg, #fff 0%, #00b2ac 25%, #fff 50%, #00b2ac 75%, #fff 100%);
+  background: linear-gradient(90deg, #fff 0%, var(--teal) 25%, #fff 50%, var(--teal) 75%, #fff 100%);
   background-size: 200% 100%;
   -webkit-background-clip: text;
   background-clip: text;
@@ -237,6 +233,9 @@
 .root :focus-visible {
   outline: 2px solid #fff;
   outline-offset: 4px;
+}
+.root .flip:focus-visible {
+  outline-color: #1b1f2a;
 }
 
 @media (prefers-reduced-motion: reduce) {

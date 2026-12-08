@@ -1,24 +1,12 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import { Outfit, Syne } from "next/font/google";
 import { CONTACT_EMAIL, buildWaLink } from "../components/contact-info";
 import CasesCarousel from "./CasesCarousel";
 import styles from "./v2.module.css";
 
 // Prototipo de rediseño (opción J — Cine). No reemplaza al home y no se indexa.
-// La tipografía se aparta de los tokens de marca solo dentro de esta ruta.
-const syne = Syne({
-  variable: "--font-v2-display",
-  subsets: ["latin"],
-  weight: ["500", "700", "800"],
-});
-
-const outfit = Outfit({
-  variable: "--font-v2-body",
-  subsets: ["latin"],
-  weight: ["300", "400", "600"],
-});
+// Usa las fuentes y colores de marca que define layout.tsx / globals.css.
 
 export const metadata: Metadata = {
   title: "Surmetric — Prototipo v2",
@@ -40,7 +28,9 @@ const MARQUEE = [
   "Comercio",
 ];
 
-const SERVICES = [
+type Service = { num: string; title: string; desc: string; tags: string; href?: string };
+
+const SERVICES: Service[] = [
   {
     num: "01",
     title: "Ordenamos tu información",
@@ -64,6 +54,7 @@ const SERVICES = [
     title: "IA para tu equipo",
     desc: "Cursos prácticos para que gerentes y administrativos usen IA en su trabajo diario. Tres niveles, con casos reales de tu empresa.",
     tags: "Capacitación · Equipos",
+    href: "/cursos/ia-para-tu-equipo",
   },
 ];
 
@@ -82,21 +73,21 @@ export default function PrototipoV2() {
 
   return (
     <div
-      className={`${styles.root} ${syne.variable} ${outfit.variable} min-h-screen overflow-clip bg-brand-dark text-white text-lg leading-[29px] font-light`}
+      className={`${styles.root} min-h-screen overflow-clip bg-brand-dark font-sans text-white text-lg leading-[29px] font-light`}
     >
       {/* ---------- Hero ---------- */}
       <section className="relative overflow-clip lg:min-h-[900px] pb-24">
         <div
           aria-hidden
-          className={`${styles.blob} ${styles.blobA} -left-[120px] -top-[160px] h-[620px] w-[620px] bg-brand-teal opacity-55`}
+          className={`${styles.blob} ${styles.blobA} -left-[120px] -top-[160px] h-[620px] w-[620px] bg-brand-teal opacity-40`}
         />
         <div
           aria-hidden
-          className={`${styles.blob} ${styles.blobB} -right-[80px] top-[180px] h-[520px] w-[520px] bg-[#17323A]`}
+          className={`${styles.blob} ${styles.blobB} -right-[80px] top-[180px] h-[520px] w-[520px] bg-brand-dark-soft`}
         />
         <div
           aria-hidden
-          className={`${styles.blob} ${styles.blobC} right-[280px] -bottom-[200px] h-[460px] w-[460px] bg-[#00B2AC] opacity-30`}
+          className={`${styles.blob} ${styles.blobC} right-[280px] -bottom-[200px] h-[460px] w-[460px] bg-brand-teal-dark opacity-25`}
         />
         <div aria-hidden className={styles.floorWrap}>
           <div className={styles.floor} />
@@ -120,7 +111,7 @@ export default function PrototipoV2() {
             <a href="#servicios" className="hidden text-brand-gray-100 hover:text-white sm:inline">
               Servicios
             </a>
-            <a href="#contacto" className="whitespace-nowrap font-semibold text-[#00B2AC] hover:text-white">
+            <a href="#contacto" className="whitespace-nowrap font-semibold text-brand-teal hover:text-white">
               Conversemos →
             </a>
           </nav>
@@ -129,7 +120,7 @@ export default function PrototipoV2() {
         <div className="relative flex flex-wrap items-center gap-x-10 gap-y-14 px-6 pt-12 lg:px-14 lg:pt-18">
           <div className={`${styles.headline} min-w-0 flex-[999_1_560px]`}>
             <h1
-              className={`${styles.display} font-extrabold text-[clamp(44px,5.4vw,82px)] leading-[0.98] tracking-[-0.04em]`}
+              className={`${styles.display} font-black text-[clamp(44px,5.4vw,82px)] leading-[0.98] tracking-[-0.04em]`}
             >
               {HEADLINE.map((w, i) => (
                 <span key={w + i}>
@@ -138,12 +129,12 @@ export default function PrototipoV2() {
                   </span>{" "}
                 </span>
               ))}
-              <span className={`${styles.word} text-[#00B2AC]`} style={{ animationDelay: "0.65s" }}>
+              <span className={`${styles.word} text-brand-teal`} style={{ animationDelay: "0.65s" }}>
                 ti.
               </span>
             </h1>
             <p
-              className={`${styles.display} ${styles.late} mt-5 font-medium text-[clamp(24px,2.6vw,40px)] leading-[1.1] text-brand-gray-300`}
+              className={`${styles.display} ${styles.late} mt-5 font-extrabold italic text-[clamp(24px,2.6vw,40px)] tracking-[-0.02em] leading-[1.1] text-brand-gray-300`}
             >
               No al revés.
             </p>
@@ -154,7 +145,7 @@ export default function PrototipoV2() {
             <div className={`${styles.late} mt-9 flex flex-wrap gap-4`}>
               <a
                 href="#contacto"
-                className="rounded-full bg-[#00B2AC] px-7 py-4 font-semibold text-brand-dark transition-colors hover:bg-white"
+                className="rounded-full bg-brand-teal px-7 py-4 font-semibold text-brand-dark transition-colors hover:bg-white"
               >
                 Conversemos →
               </a>
@@ -182,9 +173,9 @@ export default function PrototipoV2() {
               ))}
               <div
                 aria-hidden
-                className="absolute left-4 top-3.5 flex items-center gap-2 rounded-full bg-brand-dark/80 px-3 py-1 text-[13px] font-semibold leading-5 tracking-[0.1em]"
+                className="absolute left-4 top-3.5 flex items-center gap-2 rounded-full bg-brand-dark/80 px-3 py-1 font-mono text-[12px] font-medium leading-5 tracking-[0.1em]"
               >
-                <span className={`${styles.recDot} h-2 w-2 rounded-full bg-[#00B2AC]`} />
+                <span className={`${styles.recDot} h-2 w-2 rounded-full bg-brand-teal`} />
                 REEL
               </div>
             </div>
@@ -201,11 +192,11 @@ export default function PrototipoV2() {
         className="overflow-clip whitespace-nowrap border-y border-brand-dark-soft py-[18px]"
       >
         <div
-          className={`${styles.marquee} ${styles.display} text-[26px] font-bold uppercase leading-8 tracking-[0.02em] text-[#5D6978]`}
+          className={`${styles.marquee} ${styles.display} text-[26px] font-extrabold uppercase leading-8 tracking-[-0.01em] text-brand-gray-500/60`}
         >
           {[...MARQUEE, ...MARQUEE].map((t, i) => (
             <span key={i}>
-              {t} <span className="text-[#00B2AC]">✦</span>{" "}
+              {t} <span className="text-brand-teal">✦</span>{" "}
             </span>
           ))}
         </div>
@@ -217,33 +208,51 @@ export default function PrototipoV2() {
       </section>
 
       {/* ---------- Servicios ---------- */}
-      <section id="servicios" className="bg-[#17323A] px-6 py-20 lg:px-14 lg:py-24">
-        <div className="flex flex-wrap items-baseline justify-between gap-x-12 gap-y-3">
+      <section
+        id="servicios"
+        className="bg-brand-gray-50 px-6 py-20 text-brand-dark lg:px-14 lg:py-28"
+      >
+        <p className="font-mono text-[13px] font-medium uppercase tracking-[0.1em] text-brand-dark/60">
+          Servicios
+        </p>
+        <div className="mt-4 flex flex-wrap items-baseline justify-between gap-x-12 gap-y-3">
           <h2
-            className={`${styles.display} font-extrabold text-[clamp(34px,4.4vw,64px)] leading-[1.02] tracking-[-0.03em]`}
+            className={`${styles.display} font-black text-[clamp(34px,4.4vw,64px)] leading-[1.02] tracking-[-0.03em]`}
           >
             Lo que hacemos
           </h2>
-          <p className="text-[15px] text-brand-gray-300">Pasa el cursor o toca cada tarjeta para girarla.</p>
+          <p className="text-[15px] text-brand-dark/70">Pasa el cursor o toca cada tarjeta para girarla.</p>
         </div>
         <div className="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
           {SERVICES.map((s) => (
             <article key={s.num} className={styles.flip} tabIndex={0}>
               <div className={styles.flipIn}>
-                <div className={`${styles.face} bg-brand-dark`}>
+                <div className={`${styles.face} border border-brand-gray-100 bg-white`}>
                   <span
                     aria-hidden
-                    className={`${styles.display} ${styles.outline} text-[96px] font-extrabold leading-none`}
+                    className="font-mono text-[56px] font-medium leading-none text-brand-gray-500"
                   >
                     {s.num}
                   </span>
-                  <h3 className={`${styles.display} text-[26px] font-bold leading-[30px]`}>
+                  <h3 className={`${styles.display} text-[26px] font-extrabold leading-[30px] tracking-[-0.02em]`}>
                     {s.title}
                   </h3>
                 </div>
-                <div className={`${styles.face} ${styles.back}`}>
+                <div className={`${styles.face} ${styles.back} bg-brand-dark text-white`}>
                   <p className="text-[17px] font-normal leading-[26px]">{s.desc}</p>
-                  <span className="text-sm font-semibold uppercase tracking-[0.1em]">{s.tags}</span>
+                  <div className="flex flex-col gap-3">
+                    {s.href && (
+                      <Link
+                        href={s.href}
+                        className="font-semibold text-brand-teal underline-offset-4 hover:underline"
+                      >
+                        Ver los cursos →
+                      </Link>
+                    )}
+                    <span className="font-mono text-[12px] font-medium uppercase tracking-[0.1em] text-brand-gray-300">
+                      {s.tags}
+                    </span>
+                  </div>
                 </div>
               </div>
             </article>
@@ -254,7 +263,7 @@ export default function PrototipoV2() {
       {/* ---------- Contacto ---------- */}
       <section id="contacto" className="px-6 pb-24 pt-24 text-center lg:px-14 lg:pt-30">
         <h2
-          className={`${styles.display} ${styles.shine} font-extrabold text-[clamp(52px,11vw,168px)] leading-[0.95] tracking-[-0.05em]`}
+          className={`${styles.display} ${styles.shine} font-black text-[clamp(52px,11vw,168px)] leading-[0.95] tracking-[-0.05em]`}
         >
           Conversemos.
         </h2>
@@ -266,7 +275,7 @@ export default function PrototipoV2() {
             href={waLink}
             target="_blank"
             rel="noopener noreferrer"
-            className="rounded-full bg-[#00B2AC] px-[30px] py-[18px] font-semibold text-brand-dark transition-colors hover:bg-white"
+            className="rounded-full bg-brand-teal px-[30px] py-[18px] font-semibold text-brand-dark transition-colors hover:bg-white"
           >
             Escribir por WhatsApp →
           </a>
@@ -277,7 +286,7 @@ export default function PrototipoV2() {
             Enviar un correo
           </a>
         </div>
-        <p className="mt-18 text-sm text-brand-gray-500">
+        <p className="mt-18 font-mono text-[12px] uppercase tracking-[0.1em] text-brand-gray-500">
           Surmetric SpA — Ingeniería en Estrategia Tecnológica ·{" "}
           <Link href="/privacidad" className="text-brand-gray-300 underline hover:text-white">
             Privacidad
