@@ -83,7 +83,7 @@ export default function Portfolio() {
     >
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
         <div className="max-w-3xl">
-          <p className="marker-num text-brand-teal uppercase">
+          <p className="marker-num text-brand-teal-dark uppercase">
             Casos reales
           </p>
           <h2 className="mt-4 font-display text-4xl lg:text-5xl tracking-tight text-brand-dark leading-[1.1]">
@@ -190,7 +190,7 @@ export default function Portfolio() {
             </div>
 
             <div className="px-6 sm:px-8 py-5 border-t border-brand-gray-100 bg-white">
-              <p className="marker-num text-brand-teal uppercase">
+              <p className="marker-num text-brand-teal-dark uppercase">
                 {selected.tag}
               </p>
               <h3
@@ -212,7 +212,7 @@ export default function Portfolio() {
                   href={selected.href}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="mt-4 inline-flex items-center gap-1.5 rounded-full bg-brand-teal px-5 py-2.5 text-sm font-medium text-white transition-colors hover:bg-brand-dark"
+                  className="mt-4 inline-flex items-center gap-1.5 rounded-full bg-brand-teal-dark px-5 py-2.5 text-sm font-medium text-white transition-colors hover:bg-brand-dark"
                 >
                   Visitar sitio
                   <ArrowIcon />

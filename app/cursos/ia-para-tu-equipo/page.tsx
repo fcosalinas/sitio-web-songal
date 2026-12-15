@@ -58,7 +58,7 @@ export default function IaParaTuEquipoPage() {
               </Link>
             </nav>
 
-            <p className="mt-10 marker-num text-brand-teal uppercase">
+            <p className="mt-10 marker-num text-brand-teal-dark uppercase">
               Capacitación · IA aplicada
             </p>
             <h1 className="mt-4 font-display text-4xl lg:text-5xl xl:text-6xl tracking-tight text-brand-dark leading-[1.05]">

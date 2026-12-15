@@ -11,7 +11,7 @@ export default function Hero() {
 
       <div className="relative max-w-7xl mx-auto px-6 lg:px-8">
         <div className="max-w-4xl">
-          <p className="marker-num text-brand-teal uppercase animate-fade-up">
+          <p className="marker-num text-brand-teal-dark uppercase animate-fade-up">
             Tecnología que impulsa negocios
           </p>
 
@@ -33,7 +33,7 @@ export default function Hero() {
           <div className="mt-10 flex flex-wrap items-center gap-4 animate-fade-up delay-300">
             <a
               href="#contacto"
-              className="group inline-flex items-center gap-3 px-7 py-4 bg-brand-dark text-white text-base font-medium rounded-full hover:bg-brand-teal transition-all duration-300"
+              className="group inline-flex items-center gap-3 px-7 py-4 bg-brand-dark text-white text-base font-medium rounded-full hover:bg-brand-teal-dark transition-all duration-300"
             >
               Conversemos
               <span className="transition-transform group-hover:translate-x-1" aria-hidden>
