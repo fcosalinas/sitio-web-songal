@@ -38,7 +38,7 @@ const PROJECTS: Project[] = [
     tag: "Producto propio · Monitoreo y alertas",
     desc: "Monitor de sistemas con alertas operacionales y financieras, para mantener el negocio funcionando y los costos bajo control.",
     src: "/portfolio/surmonitor.png",
-    alt: "Vista ilustrativa del panel de SurMonitor con alertas operacionales y financieras",
+    alt: "Panel de SurMonitor: constelación de aplicativos, presión de cuotas e indicadores de consumo por base de datos",
   },
   {
     title: "YoLoTengo",
