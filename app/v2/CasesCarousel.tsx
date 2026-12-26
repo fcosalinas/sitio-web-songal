@@ -34,7 +34,7 @@ export default function CasesCarousel() {
   };
 
   const ctl =
-    "w-14 h-14 rounded-full border border-brand-gray-500 text-white transition-colors hover:bg-brand-teal hover:border-brand-teal hover:text-brand-dark";
+    "w-14 h-14 rounded-full border border-brand-gray-400 text-white transition-colors hover:bg-brand-teal hover:border-brand-teal hover:text-brand-dark";
 
   return (
     <div>
@@ -119,6 +119,16 @@ export default function CasesCarousel() {
         </h3>
         <p className="mt-4 max-w-[620px] text-brand-gray-300">{active.desc}</p>
         <div className="mt-3 min-h-[29px] text-brand-gray-300">
+          {!active.note && active.href && (
+            <a
+              href={active.href}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-semibold text-brand-teal underline-offset-4 hover:underline"
+            >
+              Visitar sitio ↗
+            </a>
+          )}
           {active.note && (
             <p>
               {active.note.text}{" "}

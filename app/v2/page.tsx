@@ -60,7 +60,7 @@ const SERVICES: Service[] = [
 
 const REEL = [
   { src: "/portfolio/surdat.png", alt: "Surdat en uso", cls: styles.frame1 },
-  { src: "/portfolio/akili.png", alt: "Akili en uso", cls: styles.frame2 },
+  { src: "/portfolio/surmonitor.png", alt: "SurMonitor en uso", cls: styles.frame2 },
   {
     src: "/portfolio/plataforma-ganadera.png",
     alt: "Plataforma Ganadera en uso",
@@ -151,7 +151,7 @@ export default function PrototipoV2() {
               </a>
               <a
                 href="#casos"
-                className="rounded-full border border-brand-gray-500 px-7 py-[15px] text-white transition-colors hover:border-white"
+                className="rounded-full border border-brand-gray-400 px-7 py-[15px] text-white transition-colors hover:border-white"
               >
                 Ver casos reales
               </a>
@@ -179,7 +179,7 @@ export default function PrototipoV2() {
                 REEL
               </div>
             </div>
-            <p className="mt-5 text-center text-sm leading-[22px] text-brand-gray-500">
+            <p className="mt-5 text-center text-sm leading-[22px] text-brand-gray-400">
               Maqueta animada con capturas. Aquí va el video real de marca.
             </p>
           </div>
@@ -192,7 +192,7 @@ export default function PrototipoV2() {
         className="overflow-clip whitespace-nowrap border-y border-brand-dark-soft py-[18px]"
       >
         <div
-          className={`${styles.marquee} ${styles.display} text-[26px] font-extrabold uppercase leading-8 tracking-[-0.01em] text-brand-gray-500/60`}
+          className={`${styles.marquee} ${styles.display} text-[26px] font-extrabold uppercase leading-8 tracking-[-0.01em] text-brand-gray-400/60`}
         >
           {[...MARQUEE, ...MARQUEE].map((t, i) => (
             <span key={i}>
@@ -212,7 +212,7 @@ export default function PrototipoV2() {
         id="servicios"
         className="bg-brand-gray-50 px-6 py-20 text-brand-dark lg:px-14 lg:py-28"
       >
-        <p className="font-mono text-[13px] font-medium uppercase tracking-[0.1em] text-brand-dark/60">
+        <p className="font-mono text-[13px] font-medium uppercase tracking-[0.1em] text-brand-teal-dark">
           Servicios
         </p>
         <div className="mt-4 flex flex-wrap items-baseline justify-between gap-x-12 gap-y-3">
@@ -281,12 +281,12 @@ export default function PrototipoV2() {
           </a>
           <a
             href={`mailto:${CONTACT_EMAIL}`}
-            className="rounded-full border border-brand-gray-500 px-[30px] py-[17px] text-white transition-colors hover:border-white"
+            className="rounded-full border border-brand-gray-400 px-[30px] py-[17px] text-white transition-colors hover:border-white"
           >
             Enviar un correo
           </a>
         </div>
-        <p className="mt-18 font-mono text-[12px] uppercase tracking-[0.1em] text-brand-gray-500">
+        <p className="mt-18 font-mono text-[12px] uppercase tracking-[0.1em] text-brand-gray-400">
           Surmetric SpA — Ingeniería en Estrategia Tecnológica ·{" "}
           <Link href="/privacidad" className="text-brand-gray-300 underline hover:text-white">
             Privacidad
