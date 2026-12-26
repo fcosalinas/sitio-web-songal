@@ -8,6 +8,8 @@ export type Project = {
   tag: string;
   desc: string;
   src: string;
+  /** Texto alternativo cuando la imagen no es una captura real */
+  alt?: string;
   href?: string;
   note?: { text: string; href: string; label: string };
 };
@@ -32,11 +34,11 @@ export const PROJECTS: Project[] = [
     src: "/portfolio/projecthub.png",
   },
   {
-    title: "Akili",
-    tag: "Geointeligencia satelital",
-    desc: "Identificación satelital de árboles con riesgo eléctrico para distribuidoras.",
-    src: "/portfolio/akili.png",
-    href: "https://akili.surmetric.cl",
+    title: "SurMonitor",
+    tag: "Producto propio · Monitoreo y alertas",
+    desc: "Monitor de sistemas con alertas operacionales y financieras, para mantener el negocio funcionando y los costos bajo control.",
+    src: "/portfolio/surmonitor.png",
+    alt: "Panel de SurMonitor: constelación de aplicativos, presión de cuotas e indicadores de consumo por base de datos",
   },
   {
     title: "YoLoTengo",
@@ -83,7 +85,7 @@ export default function Portfolio() {
     >
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
         <div className="max-w-3xl">
-          <p className="marker-num text-brand-teal uppercase">
+          <p className="marker-num text-brand-teal-dark uppercase">
             Casos reales
           </p>
           <h2 className="mt-4 font-display text-4xl lg:text-5xl tracking-tight text-brand-dark leading-[1.1]">
@@ -110,7 +112,7 @@ export default function Portfolio() {
                 <div className="relative aspect-[16/10] bg-brand-gray-50 overflow-hidden border-b border-brand-gray-100">
                   <Image
                     src={p.src}
-                    alt={`Captura de pantalla de ${p.title}`}
+                    alt={p.alt ?? `Captura de pantalla de ${p.title}`}
                     fill
                     sizes="(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw"
                     className="object-cover object-left-top transition-transform duration-500 group-hover:scale-[1.03]"
@@ -180,7 +182,7 @@ export default function Portfolio() {
               <div className="relative w-full" style={{ aspectRatio: "16 / 10" }}>
                 <Image
                   src={selected.src}
-                  alt={`Captura de pantalla de ${selected.title}`}
+                  alt={selected.alt ?? `Captura de pantalla de ${selected.title}`}
                   fill
                   sizes="(min-width: 1280px) 1100px, 90vw"
                   className="object-contain"
@@ -190,7 +192,7 @@ export default function Portfolio() {
             </div>
 
             <div className="px-6 sm:px-8 py-5 border-t border-brand-gray-100 bg-white">
-              <p className="marker-num text-brand-teal uppercase">
+              <p className="marker-num text-brand-teal-dark uppercase">
                 {selected.tag}
               </p>
               <h3
@@ -212,7 +214,7 @@ export default function Portfolio() {
                   href={selected.href}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="mt-4 inline-flex items-center gap-1.5 rounded-full bg-brand-teal px-5 py-2.5 text-sm font-medium text-white transition-colors hover:bg-brand-dark"
+                  className="mt-4 inline-flex items-center gap-1.5 rounded-full bg-brand-teal-dark px-5 py-2.5 text-sm font-medium text-white transition-colors hover:bg-brand-dark"
                 >
                   Visitar sitio
                   <ArrowIcon />

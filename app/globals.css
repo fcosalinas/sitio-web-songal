@@ -10,7 +10,8 @@
   --color-brand-gray-50: #f4f7fa;
   --color-brand-gray-100: #e1e8f0;
   --color-brand-gray-300: #b8c2cc;
-  --color-brand-gray-500: #8e9aa8;
+  --color-brand-gray-400: #8e9aa8; /* gris de identidad: logo, gráficos. No es texto (2.86:1) */
+  --color-brand-gray-500: #5d6978; /* texto secundario (5.59:1), Surmetric Core v0.2.3 */
   --color-brand-white: #ffffff;
 
   /* Tipografía */

@@ -44,7 +44,7 @@ export default function WhatsAppMenu() {
       aria-label="Menú de atención al cliente"
     >
       <div className="px-6 pt-6 pb-4">
-        <p className="marker-num text-brand-teal uppercase">¿En qué te ayudamos?</p>
+        <p className="marker-num text-brand-teal-dark uppercase">¿En qué te ayudamos?</p>
         <p className="mt-1 text-sm text-brand-dark/60">
           Elige una opción para escribirnos con contexto
         </p>
@@ -63,7 +63,7 @@ export default function WhatsAppMenu() {
               aria-label={`${intent.label} — Escribir por WhatsApp`}
               className="group flex items-center gap-4 px-6 py-4 hover:bg-brand-teal-light transition-colors duration-200"
             >
-              <span className="marker-num text-brand-teal shrink-0">{intent.id}</span>
+              <span className="marker-num text-brand-teal-dark shrink-0">{intent.id}</span>
               <div className="flex-1 min-w-0">
                 <p className="font-display text-brand-dark group-hover:text-brand-teal transition-colors text-base">
                   {intent.label}
