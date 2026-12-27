@@ -228,12 +228,35 @@ export default function PrototipoV2() {
             <article key={s.num} className={styles.flip} tabIndex={0}>
               <div className={styles.flipIn}>
                 <div className={`${styles.face} border border-brand-gray-100 bg-white`}>
-                  <span
-                    aria-hidden
-                    className="font-mono text-[56px] font-medium leading-none text-brand-gray-500"
-                  >
-                    {s.num}
-                  </span>
+                  <div className="flex items-start justify-between gap-3">
+                    <span
+                      aria-hidden
+                      className="font-mono text-[56px] font-medium leading-none text-brand-gray-500"
+                    >
+                      {s.num}
+                    </span>
+                    <span
+                      aria-hidden
+                      className={`${styles.hint} mt-1 flex items-center gap-1.5 whitespace-nowrap font-mono text-[11px] font-medium uppercase leading-4 tracking-[0.1em] text-brand-gray-500`}
+                    >
+                      <svg
+                        className={styles.hintIcon}
+                        width="16"
+                        height="16"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        strokeWidth="2"
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                      >
+                        <path d="M21 12a9 9 0 1 1-2.64-6.36" />
+                        <path d="M21 3v6h-6" />
+                      </svg>
+                      <span className={styles.hintTouch}>Toca para girar</span>
+                      <span className={styles.hintHover}>Pasa el cursor</span>
+                    </span>
+                  </div>
                   <h3 className={`${styles.display} text-[26px] font-extrabold leading-[30px] tracking-[-0.02em]`}>
                     {s.title}
                   </h3>

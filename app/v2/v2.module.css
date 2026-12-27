@@ -221,6 +221,25 @@
   transform: rotateY(180deg);
 }
 
+/* Indicador de que la tarjeta gira: frase según el dispositivo. */
+.hintHover { display: none; }
+@media (hover: hover) and (pointer: fine) {
+  .hintTouch { display: none; }
+  .hintHover { display: inline; }
+}
+.hintIcon {
+  flex: none;
+  transition: transform 0.8s var(--ease);
+}
+.flip:hover .hintIcon { transform: rotate(180deg); }
+@keyframes nudge {
+  0%, 80%, 100% { transform: rotate(0deg); }
+  88% { transform: rotate(-35deg); }
+}
+@media (hover: none) {
+  .hintIcon { animation: nudge 4s var(--ease) infinite; }
+}
+
 .shine {
   background: linear-gradient(90deg, #fff 0%, var(--teal) 25%, #fff 50%, var(--teal) 75%, #fff 100%);
   background-size: 200% 100%;
@@ -253,7 +272,7 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .blobA, .blobB, .blobC, .floor, .screen, .frame, .cardOn img, .marquee, .shine, .recDot {
+  .blobA, .blobB, .blobC, .floor, .screen, .frame, .cardOn img, .marquee, .shine, .recDot, .hintIcon {
     animation: none;
   }
   .word, .late {
