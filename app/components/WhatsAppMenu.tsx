@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 import { buildWaLink } from "./contact-info";
 
 const INTENTS = [
@@ -92,6 +94,13 @@ export default function WhatsAppMenu() {
           >
             contacto@surmetric.cl
           </a>
+        </p>
+        <p className="mt-2 text-sm text-brand-dark/70">
+          Al escribirnos, usaremos tus datos para responderte. Lee nuestra{" "}
+          <Link href="/privacidad" className="text-brand-teal-dark underline underline-offset-2">
+            política de privacidad
+          </Link>
+          .
         </p>
       </div>
     </div>

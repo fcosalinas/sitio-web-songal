@@ -1,144 +1,141 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 
+import { CONTACT_EMAIL } from "../components/contact-info";
+
 export const metadata: Metadata = {
   title: "Política de Privacidad — Surmetric SpA",
   description:
-    "Información sobre el tratamiento de datos personales por parte de Surmetric SpA, conforme a la Ley 21.719.",
+    "Cómo Surmetric SpA trata los datos personales que recibe por su sitio web y canales de contacto, según la Ley 19.628 y su reforma, la Ley 21.719.",
 };
 
 export default function PrivacidadPage() {
   return (
     <main className="min-h-screen bg-white">
       <div className="max-w-3xl mx-auto px-6 lg:px-8 py-24 lg:py-32">
-        <p className="marker-num text-brand-teal uppercase">Legal</p>
+        <p className="marker-num text-brand-teal-dark uppercase">Legal</p>
         <h1 className="mt-4 font-display text-4xl lg:text-5xl tracking-tight text-brand-dark leading-tight">
           Política de Privacidad
         </h1>
-        <p className="mt-4 text-brand-dark/50 text-sm">
-          Última actualización: 29 de abril de 2026
+        <p className="mt-4 text-brand-dark/70 text-sm">
+          Versión 2 · Última actualización: 28 de diciembre de 2026
         </p>
 
         <div className="mt-12 space-y-10 text-brand-dark/80 leading-relaxed">
-          <Section title="1. Responsable del tratamiento">
+          <Section title="1. Responsable y alcance">
             <p>
-              <strong>Surmetric SpA</strong> (en adelante, &ldquo;Surmetric&rdquo;), con domicilio
-              en la Región de Los Lagos, Chile, es la empresa responsable del tratamiento de sus
-              datos personales en el contexto de las comunicaciones recibidas a través del sitio
-              web <strong>surmetric.cl</strong> y los canales de contacto asociados.
+              <strong>Surmetric SpA</strong> (en adelante, &ldquo;Surmetric&rdquo;), con domicilio en la Región de Los Lagos, Chile, es responsable del tratamiento de los datos personales que recibe a través del sitio <strong>surmetric.cl</strong> y de los canales de contacto que se publican en él.
             </p>
             <p className="mt-3">
-              Para consultas relacionadas con el tratamiento de sus datos, puede contactarnos en:{" "}
+              Para cualquier consulta o solicitud sobre sus datos, escríbanos a{" "}
               <a
-                href="mailto:contacto@surmetric.cl"
-                className="text-brand-teal hover:underline"
+                href={`mailto:${CONTACT_EMAIL}`}
+                className="text-brand-teal-dark underline"
               >
-                contacto@surmetric.cl
-              </a>
-            </p>
-          </Section>
-
-          <Section title="2. Datos que recopilamos y finalidad">
-            <p>
-              Surmetric no recopila datos personales de forma automática en este sitio web. No
-              utilizamos formularios de registro, cookies de seguimiento ni sistemas de analytics
-              activos.
+                {CONTACT_EMAIL}
+              </a>.
             </p>
             <p className="mt-3">
-              Cuando usted nos contacta a través de WhatsApp o correo electrónico, nos
-              proporciona voluntariamente información como su nombre, empresa y consulta. Estos
-              datos se utilizan exclusivamente para:
-            </p>
-            <ul className="mt-2 list-disc list-inside space-y-1">
-              <li>Responder a su consulta o solicitud</li>
-              <li>Agendar reuniones o presentaciones de servicios</li>
-              <li>Enviar información relacionada con los servicios solicitados</li>
-            </ul>
-          </Section>
-
-          <Section title="3. Base legal del tratamiento">
-            <p>
-              El tratamiento de sus datos se basa en su consentimiento explícito al iniciar
-              la comunicación y en el interés legítimo de Surmetric de responder consultas
-              comerciales, conforme al artículo 13 letra b) de la Ley 21.719.
+              Esta política no cubre otros sitios a los que enlazamos, aunque sean productos de Surmetric.
             </p>
           </Section>
 
-          <Section title="4. Destinatarios y transferencias">
+          <Section title="2. Marco legal">
             <p>
-              Sus datos no son vendidos ni cedidos a terceros con fines comerciales. Pueden ser
-              accesibles por:
-            </p>
-            <ul className="mt-2 list-disc list-inside space-y-1">
-              <li>
-                <strong>Meta Platforms (WhatsApp)</strong>: cuando la comunicación se realiza
-                vía WhatsApp, Meta procesa los mensajes conforme a sus propias políticas de
-                privacidad, como encargada del servicio de mensajería.
-              </li>
-              <li>
-                <strong>Proveedores de servicios de correo</strong>: para el procesamiento del
-                correo electrónico enviado a contacto@surmetric.cl.
-              </li>
-            </ul>
-          </Section>
-
-          <Section title="5. Plazo de conservación">
-            <p>
-              Conservamos sus datos únicamente durante el tiempo necesario para atender su
-              consulta y, en caso de una relación comercial, durante la vigencia de dicha
-              relación más el plazo legal aplicable. Las comunicaciones por correo o WhatsApp
-              se conservan mientras sean necesarias para la gestión del servicio.
+              Hoy rige la Ley 19.628 sobre protección de la vida privada. La Ley 21.719, que la reforma, entra en vigencia el 15 de octubre de 2027, según la Ley 21.855. Esta política informa sobre ambas e indica qué cambia desde esa fecha.
             </p>
           </Section>
 
-          <Section title="6. Sus derechos">
+          <Section title="3. Datos que tratamos y de dónde provienen">
             <p>
-              Conforme a la Ley 21.719 sobre Protección de Datos Personales, usted tiene
-              derecho a:
+              Este sitio no tiene formularios ni registro de usuarios, y no usa cookies de seguimiento ni herramientas de analítica. Tratamos dos tipos de datos:
             </p>
-            <ul className="mt-2 list-disc list-inside space-y-1">
-              <li>
-                <strong>Acceso</strong>: conocer qué datos personales suyos tratamos
-              </li>
-              <li>
-                <strong>Rectificación</strong>: corregir datos inexactos o incompletos
-              </li>
-              <li>
-                <strong>Cancelación</strong>: solicitar la eliminación de sus datos
-              </li>
-              <li>
-                <strong>Oposición</strong>: oponerse al tratamiento de sus datos
-              </li>
-              <li>
-                <strong>Portabilidad</strong>: recibir sus datos en formato estructurado
-              </li>
+            <ul className="mt-2 list-disc pl-5 space-y-1">
+              <li><strong>Datos de contacto</strong>: los que usted nos entrega al escribirnos por WhatsApp o correo electrónico, como su nombre, número de teléfono o dirección de correo, empresa y el contenido de su mensaje.</li>
+              <li><strong>Datos técnicos de conexión</strong>: al visitar el sitio, nuestro proveedor de alojamiento recibe datos como la dirección IP, el navegador y la página solicitada. Son necesarios para entregarle el sitio y mantenerlo seguro.</li>
             </ul>
             <p className="mt-3">
-              Para ejercer cualquiera de estos derechos, escríbanos a{" "}
+              Corresponden a personas que visitan el sitio o que nos contactan. Los obtenemos de usted o de su conexión, no de fuentes de acceso público. Le pedimos no enviarnos datos sensibles, como información de salud, por estos canales.
+            </p>
+          </Section>
+
+          <Section title="4. Para qué los usamos y con qué base legal">
+            <ul className="mt-2 list-disc pl-5 space-y-1">
+              <li><strong>Responder su consulta, agendar reuniones y enviarle la información que solicite</strong>: nos basamos en la autorización que usted nos da al escribirnos para ese fin. Desde el 15 de octubre de 2027, también en las medidas previas a un contrato que usted solicite (artículo 13 letra c de la Ley 19.628 reformada).</li>
+              <li><strong>Gestionar la relación comercial, si contrata con nosotros</strong>: para cumplir el contrato y nuestras obligaciones legales. Desde el 15 de octubre de 2027, conforme al artículo 13 letras b y c.</li>
+              <li><strong>Entregar el sitio y mantenerlo seguro</strong>: desde esa misma fecha nos basamos en nuestro interés legítimo en que el sitio funcione y esté protegido (artículo 13 letra d).</li>
+            </ul>
+            <p className="mt-3">
+              Puede retirar su autorización en cualquier momento escribiéndonos. El retiro no afecta lo realizado antes.
+            </p>
+          </Section>
+
+          <Section title="5. Destinatarios y transferencias internacionales">
+            <p>
+              No vendemos sus datos ni los cedemos a terceros con fines comerciales. Intervienen estos proveedores:
+            </p>
+            <ul className="mt-2 list-disc pl-5 space-y-1">
+              <li><strong>Vercel</strong>: aloja este sitio y recibe los datos técnicos de conexión.</li>
+              <li><strong>WhatsApp (Meta)</strong>: si pulsa un enlace de WhatsApp, su navegador se conecta con Meta, que recibe datos técnicos como su dirección IP y el texto sugerido del mensaje. Si nos escribe, también transmite sus mensajes. Meta trata estos datos conforme a sus propias políticas de privacidad.</li>
+              <li><strong>Proveedor de correo electrónico</strong>: procesa los mensajes enviados a {CONTACT_EMAIL}.</li>
+            </ul>
+            <p className="mt-3">
+              Vercel y Meta son empresas de Estados Unidos, por lo que sus datos pueden tratarse fuera de Chile. También puede ocurrir con el correo, según dónde opere el proveedor. Si prefiere no usar WhatsApp, puede escribirnos por correo.
+            </p>
+          </Section>
+
+          <Section title="6. Plazo de conservación">
+            <p>
+              Conservamos sus datos de contacto mientras sean necesarios para atender su consulta. Si llegamos a tener una relación comercial, los conservamos mientras dure y por los plazos legales que correspondan después.
+            </p>
+          </Section>
+
+          <Section title="7. Sus derechos">
+            <p>
+              Conforme a la Ley 19.628, hoy puede pedirnos gratuitamente:
+            </p>
+            <ul className="mt-2 list-disc pl-5 space-y-1">
+              <li><strong>Información</strong>: qué datos suyos tenemos, de dónde provienen, para qué los usamos y a quién se transmiten.</li>
+              <li><strong>Modificación</strong>: corregir datos erróneos, inexactos, equívocos o incompletos.</li>
+              <li><strong>Eliminación o bloqueo</strong>: borrar sus datos o suspender su uso, en los casos que indica la ley.</li>
+            </ul>
+            <p className="mt-3">
+              Desde el 15 de octubre de 2027 podrá ejercer los derechos de <strong>acceso, rectificación, supresión, oposición, portabilidad y bloqueo temporal</strong>, y el de no ser objeto de decisiones basadas únicamente en tratamiento automatizado, según las condiciones de la Ley 21.719.
+            </p>
+          </Section>
+
+          <Section title="8. Cómo ejercerlos">
+            <p>
+              Escriba a{" "}
               <a
-                href="mailto:contacto@surmetric.cl"
-                className="text-brand-teal hover:underline"
+                href={`mailto:${CONTACT_EMAIL}`}
+                className="text-brand-teal-dark underline"
               >
-                contacto@surmetric.cl
+                {CONTACT_EMAIL}
               </a>{" "}
-              indicando su solicitud y datos de identificación. Responderemos en un plazo máximo
-              de 30 días hábiles.
+              e indique su nombre, el derecho que quiere ejercer, los datos a los que se refiere y un medio para responderle. Podemos pedirle antecedentes para verificar su identidad.
+            </p>
+            <ul className="mt-2 list-disc pl-5 space-y-1">
+              <li><strong>Hoy</strong>: la ley fija un plazo de dos días hábiles para pronunciarnos. Si no lo hacemos o rechazamos su solicitud, puede recurrir al juez de letras en lo civil de nuestro domicilio.</li>
+              <li><strong>Desde el 15 de octubre de 2027</strong>: el plazo será de treinta días corridos, prorrogable una vez por hasta treinta más. Si no respondemos a tiempo, podrá reclamar ante la Agencia de Protección de Datos Personales. Si rechazamos su solicitud, tendrá treinta días hábiles para hacerlo.</li>
+            </ul>
+          </Section>
+
+          <Section title="9. Decisiones automatizadas">
+            <p>
+              Este sitio no toma decisiones automatizadas sobre usted ni elabora perfiles.
             </p>
           </Section>
 
-          <Section title="7. Seguridad">
+          <Section title="10. Seguridad">
             <p>
-              Este sitio opera exclusivamente bajo HTTPS (cifrado en tránsito). Adoptamos
-              medidas técnicas y organizativas razonables para proteger los datos personales
-              que nos comunica.
+              El sitio opera bajo HTTPS, que cifra la conexión entre su navegador y el servidor que aloja el sitio. Adoptamos medidas técnicas y organizativas razonables para proteger los datos que nos comunica.
             </p>
           </Section>
 
-          <Section title="8. Modificaciones">
+          <Section title="11. Cambios a esta política">
             <p>
-              Surmetric puede actualizar esta política para reflejar cambios legales o en
-              nuestros procesos. La fecha de última actualización se indica al inicio de este
-              documento. Le recomendamos revisarla periódicamente.
+              Podemos actualizar esta política por cambios legales o en nuestros procesos. La versión y la fecha vigentes aparecen al inicio de esta página.
             </p>
           </Section>
         </div>
@@ -146,7 +143,7 @@ export default function PrivacidadPage() {
         <div className="mt-16 pt-8 border-t border-brand-gray-100">
           <Link
             href="/"
-            className="inline-flex items-center gap-2 text-brand-teal hover:underline text-sm font-medium"
+            className="inline-flex items-center gap-2 text-brand-teal-dark hover:underline text-sm font-medium"
           >
             ← Volver al sitio
           </Link>
