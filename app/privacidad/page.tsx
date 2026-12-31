@@ -18,13 +18,13 @@ export default function PrivacidadPage() {
           Política de Privacidad
         </h1>
         <p className="mt-4 text-brand-dark/70 text-sm">
-          Versión 2 · Última actualización: 28 de diciembre de 2026
+          Versión 3 · Última actualización: 31 de diciembre de 2026
         </p>
 
         <div className="mt-12 space-y-10 text-brand-dark/80 leading-relaxed">
           <Section title="1. Responsable y alcance">
             <p>
-              <strong>Surmetric SpA</strong> (en adelante, &ldquo;Surmetric&rdquo;), con domicilio en la Región de Los Lagos, Chile, es responsable del tratamiento de los datos personales que recibe a través del sitio <strong>surmetric.cl</strong> y de los canales de contacto que se publican en él.
+              <strong>Surmetric SpA</strong> (en adelante, &ldquo;Surmetric&rdquo;), con domicilio en la comuna de La Unión, Región de Los Ríos, Chile, es responsable del tratamiento de los datos personales que recibe a través del sitio <strong>surmetric.cl</strong> y de los canales de contacto que se publican en él.
             </p>
             <p className="mt-3">
               Para cualquier consulta o solicitud sobre sus datos, escríbanos a{" "}
@@ -77,10 +77,10 @@ export default function PrivacidadPage() {
             <ul className="mt-2 list-disc pl-5 space-y-1">
               <li><strong>Vercel</strong>: aloja este sitio y recibe los datos técnicos de conexión.</li>
               <li><strong>WhatsApp (Meta)</strong>: si pulsa un enlace de WhatsApp, su navegador se conecta con Meta, que recibe datos técnicos como su dirección IP y el texto sugerido del mensaje. Si nos escribe, también transmite sus mensajes. Meta trata estos datos conforme a sus propias políticas de privacidad.</li>
-              <li><strong>Proveedor de correo electrónico</strong>: procesa los mensajes enviados a {CONTACT_EMAIL}.</li>
+              <li><strong>Hostinger</strong>: provee nuestro correo electrónico y almacena los mensajes enviados a {CONTACT_EMAIL} en Francia y Alemania.</li>
             </ul>
             <p className="mt-3">
-              Vercel y Meta son empresas de Estados Unidos, por lo que sus datos pueden tratarse fuera de Chile. También puede ocurrir con el correo, según dónde opere el proveedor. Si prefiere no usar WhatsApp, puede escribirnos por correo.
+              Vercel y Meta son empresas de Estados Unidos, y Hostinger guarda los correos en la Unión Europea, por lo que sus datos se tratan fuera de Chile. Si prefiere no usar WhatsApp, puede escribirnos por correo.
             </p>
           </Section>
 
